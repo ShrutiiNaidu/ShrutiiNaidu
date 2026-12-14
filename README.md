@@ -150,6 +150,7 @@ Percentage: 87.80%
 - **LinkedIn:** [linkedin.com/in/shrutinaidu05](https://www.linkedin.com/in/shrutinaidu05/)
 - **GitHub:** [github.com/ShrutiiNaidu](https://github.com/ShrutiiNaidu)
 - **Email:** [naidushruti34@gmail.com](mailto:naidushruti34@gmail.com)
+- **Portfolio:** [shrutinaidu.xyz](shrutinaidu.xyz)
 
 ---
 
